@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Cozy Corner ♡</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;1,600;1,700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="background-overlay"></div>
+
+  <button class="menu-btn" id="menuBtn" type="button" aria-label="Meniu">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+
+  <img
+    src="https://i.postimg.cc/sgHc7mxy/Picsart-26-11-30-01-53-09-285.png"
+    alt="Your Cozy Corner Logo"
+    class="corner-logo"
+  >
+
+  <header class="top-header">
+    <h1 class="cozy-title">
+      <span class="cozy-text">Your Cozy Corner</span>
+      <span class="cozy-heart" aria-hidden="true">♡</span>
+    </h1>
+
+    <div class="search-pill">
+      <span class="heart-icon" aria-hidden="true">♡</span>
+      <input type="text" id="searchInput" placeholder="Search..." autocomplete="off">
+    </div>
+
+    <nav class="categories-bar" aria-label="Categorii">
+      <button class="category-btn active" type="button" data-category="all">All</button>
+      <button class="category-btn" type="button" data-category="cozy">Cozy</button>
+      <button class="category-btn" type="button" data-category="accessories">Accessories</button>
+      <button class="category-btn" type="button" data-category="clothes">Clothes</button>
+      <button class="category-btn" type="button" data-category="plushies">Plushies</button>
+    </nav>
+  </header>
+
+  <main class="main-content">
+    <div class="projects-grid" id="projectsGrid"></div>
+  </main>
+
+  <div class="video-modal" id="videoModal">
+    <div class="modal-overlay" id="modalOverlay"></div>
+    <div class="modal-content">
+      <button class="close-modal-btn" id="closeModalBtn" type="button">&times;</button>
+      <h3 class="modal-title" id="modalTitle">Tutorial</h3>
+      <div class="iframe-container">
+        <iframe id="youtubeIframe" src="" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
